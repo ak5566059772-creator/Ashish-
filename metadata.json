@@ -1,0 +1,6 @@
+{
+  "name": "Hisab Calculator",
+  "description": "A calculator and account ledger app to keep track of calculations, transactions, and totals (हिसाब किताब कैलकुलेटर)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
